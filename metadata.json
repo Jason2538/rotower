@@ -1,0 +1,6 @@
+{
+  "name": "별 수호자 3D 타워 디펜스",
+  "description": "로블록스 블록 토이 스타일의 별(Star) 캐릭터 뽑기 3D 원근 캔버스 타워 디펜스 및 실시간 다국어 음성 번역 게임",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
